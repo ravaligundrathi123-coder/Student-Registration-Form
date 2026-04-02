@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Registration Form</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    table.form-table { border-collapse: collapse; width: 600px; }
+    table.form-table td { padding: 8px; vertical-align: top; }
+    input[type="text"], input[type="password"], input[type="email"], input[type="number"], input[type="date"], select, textarea {
+      width: 100%; padding: 6px; box-sizing: border-box;
+    }
+    .controls { display: flex; gap: 20px; }
+  </style>
+</head>
+<body>
+  <h1>Registration Form</h1>
+
+  <form action="#" method="post" onsubmit="alert('Form submitted (demo)'); return false;">
+    <table class="form-table" border="1" cellpadding="6" cellspacing="0">
+      <tr>
+        <td><label for="fname">First Name</label></td>
+        <td><input type="text" id="fname" name="firstname" required></td>
+      </tr>
+
+      <tr>
+        <td><label for="lname">Last Name</label></td>
+        <td><input type="text" id="lname" name="lastname" required></td>
+      </tr>
+
+      <tr>
+        <td><label for="email">Email</label></td>
+        <td><input type="email" id="email" name="email" required></td>
+      </tr>
+
+      <tr>
+        <td><label for="pwd">Password</label></td>
+        <td><input type="password" id="pwd" name="password" required></td>
+      </tr>
+
+      <tr>
+        <td><label for="age">Age</label></td>
+        <td><input type="number" id="age" name="age" min="1" max="120" required></td>
+      </tr>
+
+      <tr>
+        <td><label for="dob">Date of Birth</label></td>
+        <td><input type="date" id="dob" name="dob" required></td>
+      </tr>
+
+      <tr>
+        <td>Gender</td>
+        <td class="controls">
+          <label><input type="radio" name="gender" value="male" required> Male</label>
+          <label><input type="radio" name="gender" value="female"> Female</label>
+          <label><input type="radio" name="gender" value="other"> Other</label>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Hobbies</td>
+        <td>
+          <label><input type="checkbox" name="hobby" value="reading"> Reading</label><br>
+          <label><input type="checkbox" name="hobby" value="sports"> Sports</label><br>
+          <label><input type="checkbox" name="hobby" value="music"> Music</label>
+
+        </td>
+      </tr>
+
+      <tr>
+        <td><label for="course">Course Applying For</label></td>
+        <td>
+          <select id="course" name="course" required>
+            <option value="">-- Select --</option>
+            <option value="btech">B.Tech</option>
+            <option value="mca">MCA</option>
+            <option value="msc">MSc</option>
+          </select>
+        </td>
+      </tr>
+
+      <tr>
+        <td><label for="about">About Yourself</label></td>
+        <td><textarea id="about" name="about" rows="4" placeholder="Tell us something about yourself..."></textarea></td>
+      </tr>
+
+      <tr>
+        <td colspan="2" style="text-align:center;">
+          <input type="submit" value="Submit">
+          &nbsp;
+          <input type="reset" value="Reset">
+        </td>
+      </tr>
+    </table>
+  </form>
+
+</body>
+
+</html>
+ 
